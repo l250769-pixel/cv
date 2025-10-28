@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shafay Toor - CV</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #eef2f7;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .cv-container {
+      width: 80%;
+      max-width: 950px;
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .left-panel {
+      background-color: #34495e;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .left-panel img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+
+    .left-panel h1 {
+      font-size: 1.6em;
+      margin: 15px 0 5px;
+    }
+
+    .left-panel p {
+      font-size: 0.95em;
+      margin: 5px 0;
+    }
+
+    .info {
+      margin-top: 20px;
+      text-align: left;
+      font-size: 0.95em;
+    }
+
+    .info strong {
+      color: #a8c5ff;
+    }
+
+    .right-panel {
+      padding: 30px 40px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section h2 {
+      border-bottom: 2px solid #34495e;
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+      color: #34495e;
+    }
+
+    ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f0f3f8;
+    }
+
+    .project {
+      margin-bottom: 12px;
+    }
+
+    .project h3 {
+      margin: 0;
+      color: #34495e;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+      color: #666;
+      background-color: #f7f9fc;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    @media (max-width: 768px) {
+      .cv-container {
+        grid-template-columns: 1fr;
+      }
+
+      .left-panel {
+        border-bottom: 4px solid #34495e;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv-container">
+    <div class="left-panel">
+      <img src="cv.jpg" alt="Shafay Toor">
+      <h1>Shafay Toor</h1>
+      <p>Student</p>
+      <div class="info">
+        <p><strong> City:</strong> Lahore, Pakistan</p>
+        <p><strong> Email:</strong> shafaytoor@gmail.com</p>
+        <p><strong> Phone:</strong> 0321-611-4042</p>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="section">
+        <h2>Profile</h2>
+        <p>
+          I am a Computer Science student passionate about exploring technology and innovation. I aim to expand my skills, explore new tools, and contribute creatively to the digital world.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Qualifications</h2>
+        <table>
+          <tr><th>Year</th><th>Qualification</th><th>Institute</th></tr>
+          <tr><td>2023</td><td>Matriculation</td><td>Learning Zone School System</td></tr>
+          <tr><td>2025</td><td>Intermediate</td><td>Punjab Group of Colleges (PGC)</td></tr>
+          <tr><td>2025–Present</td><td>BS Computer Science (Batch 25)</td><td>FAST NUCES</td></tr>
+        </table>
+      </div>
+
+      <div class="section">
+        <h2>Skills</h2>
+        <ul>
+          <li>Basic C++ Programming</li>
+          <li>Basic Web Development (HTML & CSS)</li>
+          <li>Basic MS Office Knowledge</li>
+          <li>Strong Communication & Teamwork Skills</li>
+          <li>Creative Writing & Problem Solving</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Hobbies</h2>
+        <ul>
+          <li>Book Reading</li>
+          <li>Sketching</li>
+          <li>Puzzle Solving</li>
+          <li>Scrolling</li>
+          <li>Pottery</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Projects</h2>
+        <div class="project">
+          <h3>Personal Website</h3>
+          <p>Developed a personal website using HTML and CSS to display academic info and contact details.</p>
+        </div>
+        <div class="project">
+          <h3>Ping Pong Game</h3>
+          <p>Built a basic ping pong game in Python, learning object motion and event handling.</p>
+        </div>
+        <div class="project">
+          <h3>Robotics Project</h3>
+          <p>Worked on a simple line-following robot using sensors and Arduino for automation basics.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Thank you for viewing my CV.
+  </div>
+
+</body>
+</html>
